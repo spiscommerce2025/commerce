@@ -1,0 +1,2 @@
+student=['ak','kk']
+print(student)
